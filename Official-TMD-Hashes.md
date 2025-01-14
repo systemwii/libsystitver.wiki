@@ -321,7 +321,7 @@ The data has format `titleID, revision1 (revision2), sha1-hash`, where revision2
 
 ## Script
 
-Made with libWiiPy 0.52.
+Made with libWiiPy 0.5.2.
 
 ```py
 # windows program-files installation: python -m pip install [lib]

@@ -1,5 +1,7 @@
 A list of TMD hashes of official system titles (`00000001-` titles on Wii and `00000007-` on vWii) excluding the System Menu, generated with a script using [libWiiPy](https://github.com/NinjaCheetah/libWiiPy) (included at the bottom of this page).
 
+The data has format `titleID, revision1 (revision2), sha1-hash`, where revision2 is decimal revision and revision1 is this parsed into hex, split into xxx.xx digits, and either side of the dot converted to decimal.
+
 ## Data
 
 ```
